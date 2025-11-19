@@ -1,0 +1,7 @@
+.hs-main{padding:24px;max-width:1200px;margin:0 auto;width:100%}
+.hs-footer{padding:12px;text-align:center;color:var(--hs-muted);font-size:13px}
+.hs-app{display:flex;flex-direction:column;min-height:100vh}
+
+/* small utilities used by layout */
+.hs-container{display:flex;justify-content:center;padding:20px}
+.hs-card{background:var(--hs-card);border:1px solid var(--hs-border);border-radius:var(--hs-radius);box-shadow:0 8px 22px rgba(15,23,42,0.04);padding:18px}

@@ -1,0 +1,6 @@
+.hs-header{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;background:linear-gradient(90deg,#fff,#f8fbff);border-bottom:1px solid var(--hs-border)}
+.hs-brand{font-weight:700;color:var(--hs-primary);text-decoration:none;font-size:18px}
+.hs-nav{display:flex;gap:12px;align-items:center}
+.hs-nav a{color:#222;text-decoration:none;padding:8px 10px;border-radius:6px}
+.hs-nav a:hover{background:#f3f6fb}
+.hs-nav a.hs-admin{background:var(--hs-primary);color:var(--hs-primary-contrast)}

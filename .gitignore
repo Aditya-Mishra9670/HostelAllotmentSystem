@@ -1,0 +1,112 @@
+# ============================
+#   GLOBAL
+# ============================
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# Temp files
+tmp/
+temp/
+*.tmp
+
+# Build / Output
+dist/
+build/
+out/
+.next/
+.vite/
+.cache/
+.cache-loader/
+
+# ============================
+#   FRONTEND (React / Vite)
+# ============================
+# Vite specific
+vite.config.ts.timestamp*
+.vite/deps/
+
+# React specific
+*.map
+*.gz
+*.br
+
+# Static build output
+frontend/dist/
+frontend/build/
+
+# ============================
+#   BACKEND (Node + Express)
+# ============================
+# Compiled output
+backend/dist/
+backend/build/
+backend/out/
+
+# PM2 logs
+.pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage reports
+coverage/
+backend/coverage/
+
+# MongoDB dump
+dump/
+*.bson
+*.mongodb
+
+# Uploaded files (if any)
+uploads/
+public/uploads/
+
+# ============================
+#   EDITOR / IDE
+# ============================
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# JetBrains (WebStorm / IntelliJ)
+.idea/
+*.iml
+
+# ============================
+#   MISC
+# ============================
+# Local env files
+backend/.env
+frontend/.env
+
+# Local database
+*.sqlite
+*.db
+
+# TypeScript
+*.tsbuildinfo
+
+# Lockfiles (optional)
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
